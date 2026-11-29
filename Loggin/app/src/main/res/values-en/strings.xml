@@ -16,4 +16,6 @@
     <string name="invalid_email_err">The email is not valid</string>
     <string name="error_passwords_no_coinciden">Passwords do not match</string>
     <string name="registro_exitoso">Registration successful</string>
+    <string name="recuperacion_enviada">Recovery email sent successfully</string>
+    <string name="bienvenida_home">You have successfully logged in to SymphonyPlayer!</string>
 </resources>
