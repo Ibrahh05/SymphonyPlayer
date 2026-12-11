@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FCEAF5FB"
+    android:orientation="vertical"
+    android:padding="24dp"
+    tools:context=".fragments.PreferencesFragment">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="24dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="Preferencias"
+        android:textSize="28sp" />
+
+    <!-- Interruptor 1: Idioma -->
+    <com.google.android.material.materialswitch.MaterialSwitch
+        android:id="@+id/switch_idioma"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Cambiar Idioma (Español / Inglés)"
+        android:textSize="18sp" />
+
+    <!-- Interruptor 2: Tema -->
+    <com.google.android.material.materialswitch.MaterialSwitch
+        android:id="@+id/switch_tema"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Tema Oscuro"
+        android:textSize="18sp" />
+
+    <!-- Interruptor 3: Notificaciones -->
+    <com.google.android.material.materialswitch.MaterialSwitch
+        android:id="@+id/switch_notificaciones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:checked="true"
+        android:text="Recibir Notificaciones"
+        android:textSize="18sp" />
+
+</LinearLayout>

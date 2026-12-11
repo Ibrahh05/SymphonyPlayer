@@ -55,8 +55,7 @@ class LogginFragment : Fragment() {
                     viewModel.uiEvent.collect { event ->
                         when (event) {
                             is LoginUiEvent.NavigateToHome -> {
-                                view.findNavController().navigate(R.id.action_logginFragment_to_homeFragment)
-                            }
+                                view.findNavController().navigate(R.id.action_logginFragment_to_scaffoldFragment)                            }
                             is LoginUiEvent.ShowError -> {
                                 Toast.makeText(requireContext(), getString(event.messageResId), Toast.LENGTH_SHORT).show()
                             }

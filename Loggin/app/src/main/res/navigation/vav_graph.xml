@@ -17,8 +17,8 @@
             android:id="@+id/action_logginFragment_to_recuperarContrasenaFragment"
             app:destination="@id/recuperarContrasenaFragment" />
         <action
-            android:id="@+id/action_logginFragment_to_homeFragment"
-            app:destination="@id/homeFragment" />
+            android:id="@+id/action_logginFragment_to_scaffoldFragment"
+            app:destination="@id/scaffoldFragment" />
     </fragment>
 
     <fragment
@@ -34,8 +34,13 @@
         tools:layout="@layout/fragment_recuperar_contrasena" />
 
     <fragment
-        android:id="@+id/homeFragment"
-        android:name="com.example.loggin.fragments.HomeFragment"
-        android:label="Home"
-        tools:layout="@layout/fragment_home" />
+        android:id="@+id/scaffoldFragment"
+        android:name="com.example.loggin.fragments.ScaffoldFragment"
+        android:label="SymphonyPlayer"
+        tools:layout="@layout/fragment_scaffold">
+        <action
+            android:id="@+id/action_scaffoldFragment_to_logginFragment"
+            app:destination="@id/logginFragment" />
+    </fragment>
+
 </navigation>
